@@ -3,7 +3,7 @@ install
         java -version
         javac -version
 
-   git clone https://github.com/Ashwak29/chat-application.git
+   git clone (https://github.com/Sharanya2912hub/Chat-Application-Java-Sockets-.git)
 
   Step 1: Start the Chat Server
 
